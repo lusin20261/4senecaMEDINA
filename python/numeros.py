@@ -1,0 +1,8 @@
+print("=================Bienvenido a mi calculadora================")
+a = input("Ingresa el primer numero")
+b =input("Ingresa el segundo numero")
+a=int(a)
+b_=int(b)
+print("la multiplicacion es,c*e")
+print("division esc/e")
+print("================Gracias===============")
